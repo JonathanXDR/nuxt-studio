@@ -58,7 +58,7 @@
     "defu": "^6.1.4",
     "destr": "^2.0.5",
     "js-yaml": "^4.1.1",
-    "minimatch": "^10.2.4",
+    "minimatch": "^11.0.10",
     "nuxt-component-meta": "^0.17.2",
     "remark-mdc": "^3.10.0",
     "shiki": "^3.23.0",
